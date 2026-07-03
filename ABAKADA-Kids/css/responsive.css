@@ -1,0 +1,55 @@
+/* ==========================================================================
+   ABAKADA Kids — responsive.css
+   Mobile-first base is in style.css; this file scales things up nicely
+   for tablets/desktops while keeping the app centered like a phone/tablet
+   frame (ideal for later WebView/Capacitor wrapping).
+   ========================================================================== */
+
+/* Small phones */
+@media (max-width: 360px) {
+  .brand h1 { font-size: 1.25rem; }
+  .glyph-upper { font-size: 2.8rem; }
+  .glyph-lower { font-size: 1.7rem; }
+  .card-grid { gap: 10px; }
+  .home-card { min-height: 130px; padding: 16px 12px; }
+}
+
+/* Tablets and up */
+@media (min-width: 600px) {
+  :root { --max-width: 680px; }
+  #app-shell { border-radius: 32px; margin: 18px auto; min-height: calc(100vh - 36px); }
+  .brand h1 { font-size: 1.7rem; }
+  .letter-progress-grid { grid-template-columns: repeat(6, 1fr); }
+  .picture-grid { grid-template-columns: repeat(4, 1fr); }
+  .letter-option-grid { grid-template-columns: repeat(4, 1fr); }
+  .memory-grid { grid-template-columns: repeat(4, 1fr); }
+  .glyph-upper { font-size: 4rem; }
+}
+
+/* Larger desktops: keep the phone/tablet-like frame centered with room around it */
+@media (min-width: 900px) {
+  body { display: flex; justify-content: center; }
+  #app-shell { margin: 28px auto; box-shadow: var(--shadow-strong); }
+}
+
+/* Landscape phones: tighten vertical rhythm */
+@media (max-height: 480px) and (orientation: landscape) {
+  .app-header { padding-top: 10px; padding-bottom: 6px; }
+  .learn-illustration { max-height: 150px; margin: 10px auto; }
+  .home-card { min-height: 110px; }
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* High contrast / accessibility helper (larger focus rings for keyboards) */
+button:focus-visible, input:focus-visible {
+  outline: 3px solid #2E8FE0;
+  outline-offset: 2px;
+}

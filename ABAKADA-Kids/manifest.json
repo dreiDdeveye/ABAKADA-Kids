@@ -1,0 +1,29 @@
+{
+  "name": "ABAKADA Kids",
+  "short_name": "ABAKADA",
+  "description": "Isang masaya at offline na app para matuto ang mga bata ng Filipino ABAKADA alphabet.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FDF9F2",
+  "theme_color": "#FF6B6B",
+  "categories": ["education", "kids", "books"],
+  "lang": "fil",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "assets/images/app-logo.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/app-logo.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [],
+  "prefer_related_applications": false
+}

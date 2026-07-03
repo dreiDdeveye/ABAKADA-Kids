@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+<meta name="description" content="ABAKADA Kids — Isang masaya at offline na app para matuto ang mga bata ng Filipino ABAKADA alphabet." />
+<meta name="theme-color" content="#FF6B6B" />
+<title>ABAKADA Kids</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Poppins:wght@500;600;700&display=swap">
+
+<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/animations.css" />
+<link rel="stylesheet" href="css/responsive.css" />
+
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="assets/icons/icon-192.svg" />
+<link rel="manifest" href="manifest.json" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="ABAKADA Kids" />
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js').catch((err) => {
+        console.warn('SW registration failed:', err);
+      });
+    });
+  }
+</script>
+</head>
+<body>
+
+  <div id="app-shell">
+    <main id="app" class="fade-in" role="main" aria-live="polite"></main>
+  </div>
+
+  <!-- Data layer -->
+  <script src="js/abakada-data.js"></script>
+
+  <!-- Visual/icon library (no emoji — custom SVG icons & illustrations) -->
+  <script src="js/icons.js"></script>
+
+  <!-- Media (IndexedDB storage + microphone recorder) -->
+  <script src="js/media.js"></script>
+
+  <!-- Audio engine (custom recordings + speech synthesis + SFX) -->
+  <script src="js/audio.js"></script>
+
+  <!-- Progress tracking (localStorage) -->
+  <script src="js/progress.js"></script>
+
+  <!-- Feature modules -->
+  <script src="js/lessons.js"></script>
+  <script src="js/games.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/media-manager-ui.js"></script>
+
+  <!-- Main app controller (loads last, wires everything together) -->
+  <script src="js/app.js"></script>
+
+</body>
+</html>
