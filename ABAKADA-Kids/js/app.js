@@ -96,7 +96,7 @@ const App = (() => {
       slideEl.className = 'onboarding-slide';
       slideEl.innerHTML = `
         <div class="onboarding-image">
-          <img src="${slide.img}" alt="" loading="lazy" />
+          <img src="${slide.img}" alt="" />
         </div>
         <div class="onboarding-content">
           <h2>${slide.title}</h2>
@@ -220,6 +220,7 @@ const App = (() => {
   // Home screen
   // ---------------------------------------------------------------
   function renderHome() {
+    root.innerHTML = '';
     const progress = Progress.completedCount(getLetters().length);
     const wrap = document.createElement('div');
     wrap.className = 'screen home-screen';
